@@ -11,13 +11,10 @@ A personal finance application available as both an **Android app and a website*
 ## 📸 Screenshots
 
 ### Light Mode
-
-
+![Expense Tracker Light Mode](https://raw.githubusercontent.com/Ajay1518-git/expense-tracker-app/main/Expense-LinkedIn-1.png)
 
 ### Dark Mode
-
-
-
+![Expense Tracker Dark Mode](https://raw.githubusercontent.com/Ajay1518-git/expense-tracker-app/main/Expense-LinkedIn-2.png)
 ---
 
 ## ✨ Features
